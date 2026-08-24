@@ -1,0 +1,9 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Power BI temp files
+*.tmp
+
+# OS files
+.DS_Store
